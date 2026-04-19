@@ -1,4 +1,4 @@
-# If I Had Invested - Crypto Investment Simulator
+# If I Had Invested - Crypto Investment Simulator (https://ifihadinvested.io/)
 
 > A WordPress plugin that answers the question every crypto spectator asks: *"What would my investment be worth today if I had bought X on Y date?"*
 
